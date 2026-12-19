@@ -1,0 +1,2088 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 5
+/Kids [ 4 0 R 12 0 R 14 0 R 16 0 R 18 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 10555
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 57.02362 764.7008 cm
+q
+0.066700 0.066700 0.066700 rg
+BT 1 0 0 1 0 5 Tm /F2 18 Tf 23 TL (2. SunShare \226 Community Renewable Energy Exchange) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 719.7008 cm
+q
+0.133300 0.133300 0.133300 RG
+.5 w
+0.941200 0.941200 0.941200 rg
+n -7 5 495.2283 38 re B*
+Q
+q
+BT 1 0 0 1 0 27.5 Tm 12 TL /F2 8.5 Tf 0.066700 0.066700 0.066700 rg (Tagline:) Tj /F1 8.5 Tf ( Make local clean-energy generation and sharing more visible.) Tj  T* /F2 8.5 Tf (Domain:) Tj /F1 8.5 Tf ( Clean energy \177 community energy insights) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 694.7008 cm
+q
+0.133300 0.133300 0.133300 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (A. Project overview) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 652.1008 cm
+q
+BT 1 0 0 1 0 27.9 Tm 12.2 TL /F2 8.7 Tf 0.102000 0.102000 0.102000 rg (Problem statement:) Tj /F1 8.7 Tf ( Small solar owners, apartment communities and local energy groups often lack a simple way to) Tj T* (understand generation patterns, share available community energy information and identify opportunities to reduce grid) Tj T* (dependence. Data may be scattered across inverter exports, spreadsheets and manual meter readings.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 609.5008 cm
+q
+BT 1 0 0 1 0 27.9 Tm 12.2 TL /F2 8.7 Tf 0.102000 0.102000 0.102000 rg (Client scenario:) Tj /F1 8.7 Tf ( A community energy cooperative wants a web product for members to register renewable installations,) Tj T* (upload monthly generation/consumption readings and view community-level trends. This educational prototype is an) Tj T* (information and coordination platform; it does not perform actual electricity trading, metering or grid dispatch.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 590.5008 cm
+q
+0.235300 0.235300 0.235300 rg
+BT 1 0 0 1 0 3 Tm /F3 10 Tf 13 TL (Target users and responsibilities) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 519.5008 cm
+q
+0.066700 0.066700 0.066700 rg
+n 0 68 493.2283 -17 re f*
+1.000000 1.000000 1.000000 rg
+n 0 51 493.2283 -17 re f*
+0.968600 0.968600 0.968600 rg
+n 0 34 493.2283 -17 re f*
+1.000000 1.000000 1.000000 rg
+n 0 17 493.2283 -17 re f*
+1.000000 1.000000 1.000000 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 55 cm
+q
+1.000000 1.000000 1.000000 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Role) Tj T* ET
+Q
+Q
+q
+1 0 0 1 124.0551 55 cm
+q
+1.000000 1.000000 1.000000 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Responsibilities) Tj T* ET
+Q
+Q
+0.000000 0.000000 0.000000 rg
+q
+1 0 0 1 5 38 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (Prosumer) Tj T* ET
+Q
+Q
+q
+1 0 0 1 124.0551 38 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (Registers a solar installation and submits generation readings.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 21 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (Community member) Tj T* ET
+Q
+Q
+q
+1 0 0 1 124.0551 21 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (Records consumption or views community energy insights.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 4 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (Cooperative coordinator) Tj T* ET
+Q
+Q
+q
+1 0 0 1 124.0551 4 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (Validates member submissions and publishes community reports.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+0.780400 0.780400 0.780400 RG
+.35 w
+n 0 68 m 493.2283 68 l S
+n 0 0 m 493.2283 0 l S
+n 0 0 m 0 68 l S
+n 493.2283 0 m 493.2283 68 l S
+n 0 51 m 493.2283 51 l S
+n 0 34 m 493.2283 34 l S
+n 0 17 m 493.2283 17 l S
+n 119.0551 0 m 119.0551 68 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 500.5008 cm
+q
+0.235300 0.235300 0.235300 rg
+BT 1 0 0 1 0 3 Tm /F3 10 Tf 13 TL (Business objectives) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 482.3008 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.7 Tf 12.2 TL (\177 Centralize renewable generation and consumption records.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 464.1008 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.7 Tf 12.2 TL (\177 Help members identify periods of surplus or high grid dependence.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 445.9008 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.7 Tf 12.2 TL (\177 Provide transparent community energy indicators and downloadable reports.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 420.9008 cm
+q
+0.133300 0.133300 0.133300 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (B. SDG alignment and measurable contribution) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 363.9008 cm
+q
+0.066700 0.066700 0.066700 rg
+n 0 52 493.2283 -17 re f*
+1.000000 1.000000 1.000000 rg
+n 0 35 493.2283 -35 re f*
+1.000000 1.000000 1.000000 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 39 cm
+q
+1.000000 1.000000 1.000000 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (SDG mapping) Tj T* ET
+Q
+Q
+q
+1 0 0 1 141.063 39 cm
+q
+1.000000 1.000000 1.000000 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Product functionality) Tj T* ET
+Q
+Q
+q
+1 0 0 1 316.811 39 cm
+q
+1.000000 1.000000 1.000000 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Measurable indicator / report) Tj T* ET
+Q
+Q
+0.000000 0.000000 0.000000 rg
+q
+1 0 0 1 5 13 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 10.8 Tm /F1 7.2 Tf 9 TL (SDG 7 \226 Affordable and Clean Energy;) Tj T* (SDG 13 \226 Climate Action) Tj T* ET
+Q
+Q
+q
+1 0 0 1 141.063 13 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 10.8 Tm /F1 7.2 Tf 9 TL (Workflow features directly capture the activity) Tj T* (described in this case study.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 316.811 4 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 19.8 Tm /F1 7.2 Tf 9 TL (Report actual platform records by date, status and) Tj T* (category; distinguish submitted, approved and) Tj T* (verified events.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+0.780400 0.780400 0.780400 RG
+.35 w
+n 0 52 m 493.2283 52 l S
+n 0 0 m 493.2283 0 l S
+n 0 0 m 0 52 l S
+n 493.2283 0 m 493.2283 52 l S
+n 0 35 m 493.2283 35 l S
+n 136.063 0 m 136.063 52 l S
+n 311.811 0 m 311.811 52 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 334.9008 cm
+q
+0.133300 0.133300 0.133300 RG
+.5 w
+0.941200 0.941200 0.941200 rg
+n -7 -7 495.2283 38 re B*
+Q
+q
+0.066700 0.066700 0.066700 rg
+BT 1 0 0 1 0 15.5 Tm /F1 8.5 Tf 12 TL (Measurement rule: report counts and quantities from recorded events. Do not claim societal or environmental outcomes from) Tj T* (application activity alone. Document assumptions for any estimate.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 309.9008 cm
+q
+0.133300 0.133300 0.133300 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (C. Functional requirements and business workflows) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 158.9008 cm
+q
+0.066700 0.066700 0.066700 rg
+n 0 146 493.2283 -17 re f*
+1.000000 1.000000 1.000000 rg
+n 0 129 493.2283 -17 re f*
+0.968600 0.968600 0.968600 rg
+n 0 112 493.2283 -26 re f*
+1.000000 1.000000 1.000000 rg
+n 0 86 493.2283 -17 re f*
+0.968600 0.968600 0.968600 rg
+n 0 69 493.2283 -26 re f*
+1.000000 1.000000 1.000000 rg
+n 0 43 493.2283 -17 re f*
+0.968600 0.968600 0.968600 rg
+n 0 26 493.2283 -26 re f*
+1.000000 1.000000 1.000000 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 133 cm
+q
+1.000000 1.000000 1.000000 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Module) Tj T* ET
+Q
+Q
+q
+1 0 0 1 112.7165 133 cm
+q
+1.000000 1.000000 1.000000 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Client requirement) Tj T* ET
+Q
+Q
+0.000000 0.000000 0.000000 rg
+q
+1 0 0 1 5 116 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (Installation profiles) Tj T* ET
+Q
+Q
+q
+1 0 0 1 112.7165 116 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (Register installation type, capacity, commissioning date, location area and owner.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 99 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (Reading submission) Tj T* ET
+Q
+Q
+q
+1 0 0 1 112.7165 90 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 10.8 Tm /F1 7.2 Tf 9 TL (Enter or import date-wise/monthly generation and consumption readings; validate non-negative values and duplicate) Tj T* (periods.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 73 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (Community insights) Tj T* ET
+Q
+Q
+q
+1 0 0 1 112.7165 73 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (Aggregate approved readings by period and show generation, consumption and estimated self-consumption.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 56 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (Opportunity board) Tj T* ET
+Q
+Q
+q
+1 0 0 1 112.7165 47 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 10.8 Tm /F1 7.2 Tf 9 TL (Members can post interest in shared installations, group purchasing or energy-saving initiatives; coordinator) Tj T* (moderates posts.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 30 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (Data quality) Tj T* ET
+Q
+Q
+q
+1 0 0 1 112.7165 30 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (Flag unusual jumps, missing periods and readings that exceed configured capacity-based plausibility thresholds.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 13 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (Reporting) Tj T* ET
+Q
+Q
+q
+1 0 0 1 112.7165 4 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 10.8 Tm /F1 7.2 Tf 9 TL (Show renewable generation recorded, participating installations, reading completeness and estimated avoided) Tj T* (emissions only when a documented factor is configured.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+0.780400 0.780400 0.780400 RG
+.35 w
+n 0 146 m 493.2283 146 l S
+n 0 0 m 493.2283 0 l S
+n 0 0 m 0 146 l S
+n 493.2283 0 m 493.2283 146 l S
+n 0 129 m 493.2283 129 l S
+n 0 112 m 493.2283 112 l S
+n 0 86 m 493.2283 86 l S
+n 0 69 m 493.2283 69 l S
+n 0 43 m 493.2283 43 l S
+n 0 26 m 493.2283 26 l S
+n 107.7165 0 m 107.7165 146 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 139.9008 cm
+q
+0.235300 0.235300 0.235300 rg
+BT 1 0 0 1 0 3 Tm /F3 10 Tf 13 TL (Mandatory business rules and exceptional scenarios) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 121.7008 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.7 Tf 12.2 TL (\177 A reading must belong to an installation or member meter and a valid period.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 103.5008 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.7 Tf 12.2 TL (\177 Prevent duplicate readings for the same source and period unless submitted as a correction.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 85.30079 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.7 Tf 12.2 TL (\177 Only approved readings appear in official community totals.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 67.10079 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.7 Tf 12.2 TL (\177 Any emissions estimate must display the emissions factor, source and calculation period.) Tj T* ET
+Q
+Q
+ 
+
+endstream
+endobj
+6 0 obj
+<<
+/F1 7 0 R
+/F2 8 0 R
+/F3 9 0 R
+/F4 10 0 R
+/F5 11 0 R
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/BaseFont /Helvetica-BoldOblique
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
+/BaseFont /Symbol
+/Name /F4
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+11 0 obj
+<<
+/BaseFont /Courier
+/Encoding /WinAnsiEncoding
+/Name /F5
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+12 0 obj
+<<
+/Contents 13 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+13 0 obj
+<<
+/Length 8482
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 57.02362 775.5008 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.7 Tf 12.2 TL (\177 The prototype must not represent estimated community allocation as a legally settled energy transaction.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 750.5008 cm
+q
+0.133300 0.133300 0.133300 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (D. Core and advanced application scope) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 707.9008 cm
+q
+BT 1 0 0 1 0 27.9 Tm 12.2 TL /F2 8.7 Tf 0.102000 0.102000 0.102000 rg (Mandatory baseline:) Tj /F1 8.7 Tf ( JWT authentication; role-based authorization; role-specific dashboards; validated forms; searchable) Tj T* (and paginated lists; server-side filtering; status-driven workflows; notifications or in-app alerts; report filters and export; global) Tj T* (API error handling; audit timestamps. Implement the workflows specified above end to end.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 688.9008 cm
+q
+0.235300 0.235300 0.235300 rg
+BT 1 0 0 1 0 3 Tm /F3 10 Tf 13 TL (Optional enhancements \(only after core scope is complete\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 670.7008 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.7 Tf 12.2 TL (\177 CSV import with column mapping and validation preview.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 652.5008 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.7 Tf 12.2 TL (\177 Rule-based anomaly detection using rolling average or capacity thresholds.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 634.3008 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.7 Tf 12.2 TL (\177 Optional weather API to annotate, not predict, generation trends.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 616.1008 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.7 Tf 12.2 TL (\177 Configurable emissions factor with source and effective date.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 591.1008 cm
+q
+0.133300 0.133300 0.133300 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (E. Technical requirements) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 465.1008 cm
+q
+0.066700 0.066700 0.066700 rg
+n 0 121 493.2283 -17 re f*
+1.000000 1.000000 1.000000 rg
+n 0 104 493.2283 -26 re f*
+0.968600 0.968600 0.968600 rg
+n 0 78 493.2283 -26 re f*
+1.000000 1.000000 1.000000 rg
+n 0 52 493.2283 -26 re f*
+0.968600 0.968600 0.968600 rg
+n 0 26 493.2283 -26 re f*
+1.000000 1.000000 1.000000 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 108 cm
+q
+1.000000 1.000000 1.000000 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Layer) Tj T* ET
+Q
+Q
+q
+1 0 0 1 104.2126 108 cm
+q
+1.000000 1.000000 1.000000 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Required technology / practice) Tj T* ET
+Q
+Q
+0.000000 0.000000 0.000000 rg
+q
+1 0 0 1 5 91 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (Backend) Tj T* ET
+Q
+Q
+q
+1 0 0 1 104.2126 82 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 10.8 Tm /F1 7.2 Tf 9 TL (Java 17+; Spring Boot 3.x; Spring Web; Spring Data JPA; Hibernate; Spring Security; JWT; Bean Validation; DTOs;) Tj T* (service layer; global exception handling; transaction management.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 65 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (Database) Tj T* ET
+Q
+Q
+q
+1 0 0 1 104.2126 56 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 10.8 Tm /F1 7.2 Tf 9 TL (MySQL; normalized relational schema; PK/FK constraints; unique constraints; indexes for common filters;) Tj T* (created/updated timestamps.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 39 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (Frontend) Tj T* ET
+Q
+Q
+q
+1 0 0 1 104.2126 30 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 10.8 Tm /F1 7.2 Tf 9 TL (React; functional components and Hooks; React Router; Axios; Bootstrap or Material UI; Recharts or Chart.js;) Tj T* (responsive and accessible forms.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 13 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (Engineering) Tj T* ET
+Q
+Q
+q
+1 0 0 1 104.2126 4 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 10.8 Tm /F1 7.2 Tf 9 TL (Git branches and pull requests; environment-based configuration; API documentation \(OpenAPI/Swagger\); Postman) Tj T* (collection; structured logs; no secrets committed to Git.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+0.780400 0.780400 0.780400 RG
+.35 w
+n 0 121 m 493.2283 121 l S
+n 0 0 m 493.2283 0 l S
+n 0 0 m 0 121 l S
+n 493.2283 0 m 493.2283 121 l S
+n 0 104 m 493.2283 104 l S
+n 0 78 m 493.2283 78 l S
+n 0 52 m 493.2283 52 l S
+n 0 26 m 493.2283 26 l S
+n 99.2126 0 m 99.2126 121 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 440.1008 cm
+q
+0.133300 0.133300 0.133300 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (F. Database design) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 299.1008 cm
+q
+0.066700 0.066700 0.066700 rg
+n 0 136 493.2283 -17 re f*
+1.000000 1.000000 1.000000 rg
+n 0 119 493.2283 -17 re f*
+0.968600 0.968600 0.968600 rg
+n 0 102 493.2283 -17 re f*
+1.000000 1.000000 1.000000 rg
+n 0 85 493.2283 -17 re f*
+0.968600 0.968600 0.968600 rg
+n 0 68 493.2283 -17 re f*
+1.000000 1.000000 1.000000 rg
+n 0 51 493.2283 -17 re f*
+0.968600 0.968600 0.968600 rg
+n 0 34 493.2283 -17 re f*
+1.000000 1.000000 1.000000 rg
+n 0 17 493.2283 -17 re f*
+1.000000 1.000000 1.000000 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 123 cm
+q
+1.000000 1.000000 1.000000 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Entity) Tj T* ET
+Q
+Q
+q
+1 0 0 1 112.7165 123 cm
+q
+1.000000 1.000000 1.000000 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Suggested key attributes) Tj T* ET
+Q
+Q
+0.000000 0.000000 0.000000 rg
+q
+1 0 0 1 5 106 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (User) Tj T* ET
+Q
+Q
+q
+1 0 0 1 112.7165 106 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (id, name, email, password_hash, role) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 89 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (Installation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 112.7165 89 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (id, owner_id, type, capacity_kw, commissioned_on, area) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 72 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (EnergyReading) Tj T* ET
+Q
+Q
+q
+1 0 0 1 112.7165 72 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (id, installation_id, period_start, period_end, generation_kwh, consumption_kwh, status) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 55 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (ReadingReview) Tj T* ET
+Q
+Q
+q
+1 0 0 1 112.7165 55 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (id, reading_id, reviewer_id, decision, comment, reviewed_at) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 38 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (CommunityPost) Tj T* ET
+Q
+Q
+q
+1 0 0 1 112.7165 38 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (id, author_id, title, description, category, status) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 21 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (EmissionFactor) Tj T* ET
+Q
+Q
+q
+1 0 0 1 112.7165 21 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (id, region, factor_kg_per_kwh, source, effective_from) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 4 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (Notification) Tj T* ET
+Q
+Q
+q
+1 0 0 1 112.7165 4 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (id, user_id, message, read_at) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+0.780400 0.780400 0.780400 RG
+.35 w
+n 0 136 m 493.2283 136 l S
+n 0 0 m 493.2283 0 l S
+n 0 0 m 0 136 l S
+n 493.2283 0 m 493.2283 136 l S
+n 0 119 m 493.2283 119 l S
+n 0 102 m 493.2283 102 l S
+n 0 85 m 493.2283 85 l S
+n 0 68 m 493.2283 68 l S
+n 0 51 m 493.2283 51 l S
+n 0 34 m 493.2283 34 l S
+n 0 17 m 493.2283 17 l S
+n 107.7165 0 m 107.7165 136 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 268.7008 cm
+q
+BT 1 0 0 1 0 15.7 Tm 12.2 TL /F2 8.7 Tf 0.102000 0.102000 0.102000 rg (Relationships:) Tj /F1 8.7 Tf ( User 1\227many Installation; Installation 1\227many EnergyReading; EnergyReading 1\2270/1 ReadingReview;) Tj T* (User 1\227many CommunityPost; EmissionFactor is selected by region and effective period.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 226.1008 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 27.9 Tm /F1 8.7 Tf 12.2 TL (Suggested ERD direction: draw each entity as a table with PK/FK labels, cardinalities and unique constraints. Include) Tj T* (lookup/status values as enums or reference tables. The relationship summary above is the minimum expected model; teams) Tj T* (should add join entities where membership or many-to-many relationships require them.) Tj T* ET
+Q
+Q
+ 
+
+endstream
+endobj
+14 0 obj
+<<
+/Contents 15 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+15 0 obj
+<<
+/Length 13900
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 57.02362 771.7008 cm
+q
+0.133300 0.133300 0.133300 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (G. REST API specification) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 604.7008 cm
+q
+0.066700 0.066700 0.066700 rg
+n 0 162 493.2283 -26 re f*
+1.000000 1.000000 1.000000 rg
+n 0 136 493.2283 -17 re f*
+0.968600 0.968600 0.968600 rg
+n 0 119 493.2283 -17 re f*
+1.000000 1.000000 1.000000 rg
+n 0 102 493.2283 -17 re f*
+0.968600 0.968600 0.968600 rg
+n 0 85 493.2283 -17 re f*
+1.000000 1.000000 1.000000 rg
+n 0 68 493.2283 -17 re f*
+0.968600 0.968600 0.968600 rg
+n 0 51 493.2283 -17 re f*
+1.000000 1.000000 1.000000 rg
+n 0 34 493.2283 -17 re f*
+0.968600 0.968600 0.968600 rg
+n 0 17 493.2283 -17 re f*
+1.000000 1.000000 1.000000 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 149 cm
+q
+1.000000 1.000000 1.000000 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Method) Tj T* ET
+Q
+Q
+q
+1 0 0 1 47.51969 149 cm
+q
+1.000000 1.000000 1.000000 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Endpoint) Tj T* ET
+Q
+Q
+q
+1 0 0 1 200.5906 149 cm
+q
+1.000000 1.000000 1.000000 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Role) Tj T* ET
+Q
+Q
+q
+1 0 0 1 291.2992 149 cm
+q
+1.000000 1.000000 1.000000 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Purpose) Tj T* ET
+Q
+Q
+q
+1 0 0 1 438.7008 140 cm
+q
+1.000000 1.000000 1.000000 rg
+BT 1 0 0 1 0 10.5 Tm /F2 7.5 Tf 9 TL (Expected) Tj T* (status) Tj T* ET
+Q
+Q
+0.000000 0.000000 0.000000 rg
+q
+1 0 0 1 5 123 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (POST) Tj T* ET
+Q
+Q
+q
+1 0 0 1 47.51969 123 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (/api/installations) Tj T* ET
+Q
+Q
+q
+1 0 0 1 200.5906 123 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (Prosumer) Tj T* ET
+Q
+Q
+q
+1 0 0 1 291.2992 123 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (Register renewable installation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 438.7008 123 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (201, 400) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 106 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (POST) Tj T* ET
+Q
+Q
+q
+1 0 0 1 47.51969 106 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (/api/installations/{id}/readings) Tj T* ET
+Q
+Q
+q
+1 0 0 1 200.5906 106 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (Prosumer) Tj T* ET
+Q
+Q
+q
+1 0 0 1 291.2992 106 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (Submit generation/consumption reading) Tj T* ET
+Q
+Q
+q
+1 0 0 1 438.7008 106 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (201, 409, 422) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 89 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (GET) Tj T* ET
+Q
+Q
+q
+1 0 0 1 47.51969 89 cm
+q
+BT 1 0 0 1 0 1.8 Tm 9 TL /F1 7.2 Tf 0.102000 0.102000 0.102000 rg (/api/readings?status=PENDING) Tj (&page;) Tj (=0) Tj T* ET
+Q
+Q
+q
+1 0 0 1 200.5906 89 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (Coordinator) Tj T* ET
+Q
+Q
+q
+1 0 0 1 291.2992 89 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (Review queue) Tj T* ET
+Q
+Q
+q
+1 0 0 1 438.7008 89 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (200, 403) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 72 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (PATCH) Tj T* ET
+Q
+Q
+q
+1 0 0 1 47.51969 72 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (/api/readings/{id}/review) Tj T* ET
+Q
+Q
+q
+1 0 0 1 200.5906 72 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (Coordinator) Tj T* ET
+Q
+Q
+q
+1 0 0 1 291.2992 72 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (Approve or reject reading) Tj T* ET
+Q
+Q
+q
+1 0 0 1 438.7008 72 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (200, 403, 409) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 55 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (GET) Tj T* ET
+Q
+Q
+q
+1 0 0 1 47.51969 55 cm
+q
+BT 1 0 0 1 0 1.8 Tm 9 TL /F1 7.2 Tf 0.102000 0.102000 0.102000 rg (/api/insights/community?from=) Tj (&to;) Tj (=) Tj T* ET
+Q
+Q
+q
+1 0 0 1 200.5906 55 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (Member) Tj T* ET
+Q
+Q
+q
+1 0 0 1 291.2992 55 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (View approved energy trends) Tj T* ET
+Q
+Q
+q
+1 0 0 1 438.7008 55 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (200) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 38 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (GET) Tj T* ET
+Q
+Q
+q
+1 0 0 1 47.51969 38 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (/api/insights/installation/{id}) Tj T* ET
+Q
+Q
+q
+1 0 0 1 200.5906 38 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (Owner / Coordinator) Tj T* ET
+Q
+Q
+q
+1 0 0 1 291.2992 38 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (View installation history) Tj T* ET
+Q
+Q
+q
+1 0 0 1 438.7008 38 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (200, 403) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 21 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (POST) Tj T* ET
+Q
+Q
+q
+1 0 0 1 47.51969 21 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (/api/community-posts) Tj T* ET
+Q
+Q
+q
+1 0 0 1 200.5906 21 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (Member) Tj T* ET
+Q
+Q
+q
+1 0 0 1 291.2992 21 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (Publish initiative interest) Tj T* ET
+Q
+Q
+q
+1 0 0 1 438.7008 21 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (201, 400) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 4 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (GET) Tj T* ET
+Q
+Q
+q
+1 0 0 1 47.51969 4 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (/api/reports/energy?period=monthly) Tj T* ET
+Q
+Q
+q
+1 0 0 1 200.5906 4 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (Coordinator) Tj T* ET
+Q
+Q
+q
+1 0 0 1 291.2992 4 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (Download aggregate report) Tj T* ET
+Q
+Q
+q
+1 0 0 1 438.7008 4 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (200, 403) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+0.780400 0.780400 0.780400 RG
+.35 w
+n 0 162 m 493.2283 162 l S
+n 0 0 m 493.2283 0 l S
+n 0 0 m 0 162 l S
+n 493.2283 0 m 493.2283 162 l S
+n 0 136 m 493.2283 136 l S
+n 0 119 m 493.2283 119 l S
+n 0 102 m 493.2283 102 l S
+n 0 85 m 493.2283 85 l S
+n 0 68 m 493.2283 68 l S
+n 0 51 m 493.2283 51 l S
+n 0 34 m 493.2283 34 l S
+n 0 17 m 493.2283 17 l S
+n 42.51969 0 m 42.51969 162 l S
+n 195.5906 0 m 195.5906 162 l S
+n 286.2992 0 m 286.2992 162 l S
+n 433.7008 0 m 433.7008 162 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 585.7008 cm
+q
+0.235300 0.235300 0.235300 rg
+BT 1 0 0 1 0 3 Tm /F3 10 Tf 13 TL (Representative request and response contract) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 543.1008 cm
+q
+BT 1 0 0 1 0 27.9 Tm 12.2 TL /F1 8.7 Tf 0.102000 0.102000 0.102000 rg (Example request \(adapt field names to the selected resource\): ) Tj /F5 8.7 Tf (POST /api/) Tj (<) Tj (resource) Tj (>) Tj /F1 8.7 Tf ( with JSON body containing only) Tj T* (writable fields, such as ) Tj /F5 8.7 Tf ({ "title": "Example", "quantity": 12, "unit": "kg" }) Tj /F1 8.7 Tf (. Do not accept ownerId, role,) Tj T* (status or audit timestamps from the client when these must be derived by the server.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 500.5008 cm
+q
+BT 1 0 0 1 0 27.9 Tm 12.2 TL /F1 8.7 Tf 0.102000 0.102000 0.102000 rg (Example success response: ) Tj /F5 8.7 Tf ({ "id": 1042, "status": "CREATED", "message": "Request accepted" }) Tj /F1 8.7 Tf (.) Tj T* (Validation errors should return HTTP 400 with field-level details; unauthenticated requests 401; unauthorized access 403;) Tj T* (missing records 404; conflicting state or quantity 409; semantically invalid business operations 422.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 475.5008 cm
+q
+0.133300 0.133300 0.133300 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (H. Frontend screens) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 457.3008 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.7 Tf 12.2 TL (\177 Member home with generation and consumption summary) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 439.1008 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.7 Tf 12.2 TL (\177 Installation registration and detail) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 420.9008 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.7 Tf 12.2 TL (\177 Reading entry/import screen with validation feedback) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 402.7008 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.7 Tf 12.2 TL (\177 Coordinator reading-review queue) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 384.5008 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.7 Tf 12.2 TL (\177 Community trend charts and comparison filters) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 366.3008 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.7 Tf 12.2 TL (\177 Community opportunity board) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 348.1008 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.7 Tf 12.2 TL (\177 Report export and data-quality alerts) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 323.1008 cm
+q
+0.133300 0.133300 0.133300 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (I. Logical system architecture) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 241.5654 cm
+0.941200 0.941200 0.941200 rg
+0.133300 0.133300 0.133300 RG
+n
+8.503937 17.00787 m
+60 17.00787 l
+64.70098 17.00787 68.50394 20.81083 68.50394 25.51181 c
+68.50394 51.02362 l
+68.50394 55.7246 64.70098 59.52756 60 59.52756 c
+8.503937 59.52756 l
+3.802961 59.52756 0 55.7246 0 51.02362 c
+0 25.51181 l
+0 20.81083 3.802961 17.00787 8.503937 17.00787 c
+h
+B*
+0.066700 0.066700 0.066700 rg
+BT /F2 7 Tf 8.4 TL ET
+BT 1 0 0 1 24.72147 42.51969 Tm (React) Tj T* ET
+BT 1 0 0 1 16.5 32.59843 Tm (UI + Router) Tj T* ET
+0.235300 0.235300 0.235300 RG
+1.2 w
+n 68.50394 38.26772 m 78.4252 38.26772 l S
+n 78.4252 38.26772 m 74.17323 42.51969 l S
+n 78.4252 38.26772 m 74.17323 34.01575 l S
+0.941200 0.941200 0.941200 rg
+0.133300 0.133300 0.133300 RG
+n
+91.1811 17.00787 m
+142.6772 17.00787 l
+147.3781 17.00787 151.1811 20.81083 151.1811 25.51181 c
+151.1811 51.02362 l
+151.1811 55.7246 147.3781 59.52756 142.6772 59.52756 c
+91.1811 59.52756 l
+86.48013 59.52756 82.67717 55.7246 82.67717 51.02362 c
+82.67717 25.51181 l
+82.67717 20.81083 86.48013 17.00787 91.1811 17.00787 c
+h
+B*
+0.066700 0.066700 0.066700 rg
+BT /F2 7 Tf 8.4 TL ET
+BT 1 0 0 1 91.5 42.51969 Tm (Spring Security) Tj T* ET
+BT 1 0 0 1 109.5 32.59843 Tm (JWT) Tj T* ET
+0.235300 0.235300 0.235300 RG
+1.2 w
+n 151.1811 38.26772 m 161.1024 38.26772 l S
+n 161.1024 38.26772 m 156.8504 42.51969 l S
+n 161.1024 38.26772 m 156.8504 34.01575 l S
+0.941200 0.941200 0.941200 rg
+0.133300 0.133300 0.133300 RG
+n
+173.8583 17.00787 m
+225.3543 17.00787 l
+230.0553 17.00787 233.8583 20.81083 233.8583 25.51181 c
+233.8583 51.02362 l
+233.8583 55.7246 230.0553 59.52756 225.3543 59.52756 c
+173.8583 59.52756 l
+169.1573 59.52756 165.3543 55.7246 165.3543 51.02362 c
+165.3543 25.51181 l
+165.3543 20.81083 169.1573 17.00787 173.8583 17.00787 c
+h
+B*
+0.066700 0.066700 0.066700 rg
+BT /F2 7 Tf 8.4 TL ET
+BT 1 0 0 1 171.5 42.51969 Tm (REST Controllers) Tj T* ET
+BT 1 0 0 1 188.5 32.59843 Tm (DTOs) Tj T* ET
+0.235300 0.235300 0.235300 RG
+1.2 w
+n 233.8583 38.26772 m 243.7795 38.26772 l S
+n 243.7795 38.26772 m 239.5276 42.51969 l S
+n 243.7795 38.26772 m 239.5276 34.01575 l S
+0.941200 0.941200 0.941200 rg
+0.133300 0.133300 0.133300 RG
+n
+256.5354 17.00787 m
+308.0315 17.00787 l
+312.7325 17.00787 316.5354 20.81083 316.5354 25.51181 c
+316.5354 51.02362 l
+316.5354 55.7246 312.7325 59.52756 308.0315 59.52756 c
+256.5354 59.52756 l
+251.8345 59.52756 248.0315 55.7246 248.0315 51.02362 c
+248.0315 25.51181 l
+248.0315 20.81083 251.8345 17.00787 256.5354 17.00787 c
+h
+B*
+0.066700 0.066700 0.066700 rg
+BT /F2 7 Tf 8.4 TL ET
+BT 1 0 0 1 260.0 42.51969 Tm (Service Layer) Tj T* ET
+BT 1 0 0 1 255.0 32.59843 Tm (Business Logic) Tj T* ET
+0.235300 0.235300 0.235300 RG
+1.2 w
+n 316.5354 38.26772 m 326.4567 38.26772 l S
+n 326.4567 38.26772 m 322.2047 42.51969 l S
+n 326.4567 38.26772 m 322.2047 34.01575 l S
+0.941200 0.941200 0.941200 rg
+0.133300 0.133300 0.133300 RG
+n
+339.2126 17.00787 m
+390.7087 17.00787 l
+395.4096 17.00787 399.2126 20.81083 399.2126 25.51181 c
+399.2126 51.02362 l
+399.2126 55.7246 395.4096 59.52756 390.7087 59.52756 c
+339.2126 59.52756 l
+334.5116 59.52756 330.7087 55.7246 330.7087 51.02362 c
+330.7087 25.51181 l
+330.7087 20.81083 334.5116 17.00787 339.2126 17.00787 c
+h
+B*
+0.066700 0.066700 0.066700 rg
+BT /F2 7 Tf 8.4 TL ET
+BT 1 0 0 1 338.5 42.51969 Tm (Spring Data JPA) Tj T* ET
+BT 1 0 0 1 349.0 32.59843 Tm (Hibernate) Tj T* ET
+0.235300 0.235300 0.235300 RG
+1.2 w
+n 399.2126 38.26772 m 409.1339 38.26772 l S
+n 409.1339 38.26772 m 404.8819 42.51969 l S
+n 409.1339 38.26772 m 404.8819 34.01575 l S
+0.941200 0.941200 0.941200 rg
+0.133300 0.133300 0.133300 RG
+n
+421.8898 17.00787 m
+473.3858 17.00787 l
+478.0868 17.00787 481.8898 20.81083 481.8898 25.51181 c
+481.8898 51.02362 l
+481.8898 55.7246 478.0868 59.52756 473.3858 59.52756 c
+421.8898 59.52756 l
+417.1888 59.52756 413.3858 55.7246 413.3858 51.02362 c
+413.3858 25.51181 l
+413.3858 20.81083 417.1888 17.00787 421.8898 17.00787 c
+h
+B*
+0.066700 0.066700 0.066700 rg
+BT /F2 7 Tf 8.4 TL ET
+BT 1 0 0 1 435.5 42.51969 Tm (MySQL) Tj T* ET
+BT 1 0 0 1 422.5 32.59843 Tm (Relational Data) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 216.3654 cm
+q
+0.333300 0.333300 0.333300 rg
+BT 1 0 0 1 0 11.8 Tm /F1 7.4 Tf 9.6 TL (External services \(email, maps, file storage or weather where applicable\) must be accessed through backend adapters. The browser must never) Tj T* (hold third-party secret keys. For a classroom demo, integrations may be replaced by a documented mock adapter.) Tj T* ET
+Q
+Q
+ 
+
+endstream
+endobj
+16 0 obj
+<<
+/Contents 17 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+17 0 obj
+<<
+/Length 9203
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 57.02362 771.7008 cm
+q
+0.133300 0.133300 0.133300 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (J. Testing requirements) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 621.7008 cm
+q
+0.066700 0.066700 0.066700 rg
+n 0 145 493.2283 -17 re f*
+1.000000 1.000000 1.000000 rg
+n 0 128 493.2283 -17 re f*
+0.968600 0.968600 0.968600 rg
+n 0 111 493.2283 -17 re f*
+1.000000 1.000000 1.000000 rg
+n 0 94 493.2283 -17 re f*
+0.968600 0.968600 0.968600 rg
+n 0 77 493.2283 -17 re f*
+1.000000 1.000000 1.000000 rg
+n 0 60 493.2283 -17 re f*
+0.968600 0.968600 0.968600 rg
+n 0 43 493.2283 -17 re f*
+1.000000 1.000000 1.000000 rg
+n 0 26 493.2283 -26 re f*
+1.000000 1.000000 1.000000 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 132 cm
+q
+1.000000 1.000000 1.000000 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Test category) Tj T* ET
+Q
+Q
+q
+1 0 0 1 109.8819 132 cm
+q
+1.000000 1.000000 1.000000 rg
+BT 1 0 0 1 0 1.5 Tm /F2 7.5 Tf 9 TL (Minimum test evidence) Tj T* ET
+Q
+Q
+0.000000 0.000000 0.000000 rg
+q
+1 0 0 1 5 115 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (Positive workflow) Tj T* ET
+Q
+Q
+q
+1 0 0 1 109.8819 115 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (Create a valid record; complete the expected status flow; verify persisted data and dashboard updates.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 98 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (Negative validation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 109.8819 98 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (Missing required fields, invalid formats, negative quantity, invalid date range and unsupported status transition.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 81 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (Authorization) Tj T* ET
+Q
+Q
+q
+1 0 0 1 109.8819 81 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (Unauthenticated call; wrong role; user attempts to access another organization's or user's record.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 64 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (Concurrency / integrity) Tj T* ET
+Q
+Q
+q
+1 0 0 1 109.8819 64 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (Two users attempt to reserve or allocate the same remaining quantity; verify no over-commitment.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 47 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (Integration) Tj T* ET
+Q
+Q
+q
+1 0 0 1 109.8819 47 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (React form ) Tj /F4 7.2 Tf 9 TL (\256) Tj /F1 7.2 Tf 9 TL ( Axios ) Tj /F4 7.2 Tf 9 TL (\256) Tj /F1 7.2 Tf 9 TL ( REST API ) Tj /F4 7.2 Tf 9 TL (\256) Tj /F1 7.2 Tf 9 TL ( service ) Tj /F4 7.2 Tf 9 TL (\256) Tj /F1 7.2 Tf 9 TL ( repository ) Tj /F4 7.2 Tf 9 TL (\256) Tj /F1 7.2 Tf 9 TL ( MySQL; verify response and UI error state.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 30 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (Reporting) Tj T* ET
+Q
+Q
+q
+1 0 0 1 109.8819 30 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (Compare dashboard totals with known test records; ensure only approved/verified states are counted.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 13 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 1.8 Tm /F1 7.2 Tf 9 TL (Security) Tj T* ET
+Q
+Q
+q
+1 0 0 1 109.8819 4 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 10.8 Tm /F1 7.2 Tf 9 TL (Password hashing, JWT expiry, server-side role checks, input validation, safe file upload limits and no secrets in) Tj T* (source.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+0.780400 0.780400 0.780400 RG
+.35 w
+n 0 145 m 493.2283 145 l S
+n 0 0 m 493.2283 0 l S
+n 0 0 m 0 145 l S
+n 493.2283 0 m 493.2283 145 l S
+n 0 128 m 493.2283 128 l S
+n 0 111 m 493.2283 111 l S
+n 0 94 m 493.2283 94 l S
+n 0 77 m 493.2283 77 l S
+n 0 60 m 493.2283 60 l S
+n 0 43 m 493.2283 43 l S
+n 0 26 m 493.2283 26 l S
+n 104.8819 0 m 104.8819 145 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 596.7008 cm
+q
+0.133300 0.133300 0.133300 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (K. Resume value and interview preparation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 578.5008 cm
+q
+BT 1 0 0 1 0 3.5 Tm 12.2 TL /F2 8.7 Tf 0.102000 0.102000 0.102000 rg (Professional resume project title:) Tj /F1 8.7 Tf ( 2. SunShare) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 559.5008 cm
+q
+0.235300 0.235300 0.235300 rg
+BT 1 0 0 1 0 3 Tm /F3 10 Tf 13 TL (Resume summary) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 516.9008 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 27.9 Tm /F1 8.7 Tf 12.2 TL (Built a community energy information platform for renewable installation owners and cooperative members. The application) Tj T* -0.104666 Tw (records generation and consumption readings, validates submissions, and presents approved energy trends with transparent,) Tj T* 0 Tw (configurable impact estimates.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 486.5008 cm
+q
+BT 1 0 0 1 0 15.7 Tm 12.2 TL /F2 8.7 Tf 0.102000 0.102000 0.102000 rg (Recommended technology stack:) Tj /F1 8.7 Tf ( Java 17+, Spring Boot 3.x, Spring Web, Spring Security, JWT, Spring Data JPA,) Tj T* (Hibernate, MySQL, React, React Router, Axios, Bootstrap/Material UI, Recharts/Chart.js, Postman, Git.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 467.5008 cm
+q
+0.235300 0.235300 0.235300 rg
+BT 1 0 0 1 0 3 Tm /F3 10 Tf 13 TL (Resume bullet points \(use only after implementing and testing each item\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 449.3008 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.7 Tf 12.2 TL (\177 Developed a community renewable-energy insights platform with Spring Boot, React, Spring Data JPA and MySQL.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 418.9008 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 15.7 Tm /F1 8.7 Tf 12.2 TL (\177 Implemented installation registration, period-based energy readings, CSV import validation and coordinator approval) Tj T* (workflows.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 400.7008 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.7 Tf 12.2 TL (\177 Built REST endpoints and interactive dashboards for generation, consumption and community-level trends.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 382.5008 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.7 Tf 12.2 TL (\177 Added rule-based data-quality checks to flag duplicate, missing and implausible energy readings.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 364.3008 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.7 Tf 12.2 TL (\177 Implemented traceable emissions-estimation reports using configurable factors and clear estimate disclosures.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 345.3008 cm
+q
+0.235300 0.235300 0.235300 rg
+BT 1 0 0 1 0 3 Tm /F3 10 Tf 13 TL (Technical challenges to solve) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 327.1008 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.7 Tf 12.2 TL (\177 Prevent duplicate or overlapping readings.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 308.9008 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.7 Tf 12.2 TL (\177 Design approval and correction history for user-submitted data.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 290.7008 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.7 Tf 12.2 TL (\177 Aggregate data accurately across periods and time zones.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 272.5008 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.7 Tf 12.2 TL (\177 Clearly communicate estimates versus verified meter data.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 253.5008 cm
+q
+0.235300 0.235300 0.235300 rg
+BT 1 0 0 1 0 3 Tm /F3 10 Tf 13 TL (Important architectural decisions to explain) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 235.3008 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.7 Tf 12.2 TL (\177 Store readings as period-based records with source and approval status.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 217.1008 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.7 Tf 12.2 TL (\177 Use a separate review entity to preserve decisions and comments.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 198.9008 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.7 Tf 12.2 TL (\177 Use decimal numeric columns and explicit units \(kWh, kW\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 180.7008 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.7 Tf 12.2 TL (\177 Calculate community totals from approved readings only.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 161.7008 cm
+q
+0.235300 0.235300 0.235300 rg
+BT 1 0 0 1 0 3 Tm /F3 10 Tf 13 TL (Business logic to understand) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 143.5008 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.7 Tf 12.2 TL (\177 A reading must belong to an installation or member meter and a valid period.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 125.3008 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.7 Tf 12.2 TL (\177 Prevent duplicate readings for the same source and period unless submitted as a correction.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 107.1008 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.7 Tf 12.2 TL (\177 Only approved readings appear in official community totals.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 88.90079 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.7 Tf 12.2 TL (\177 Any emissions estimate must display the emissions factor, source and calculation period.) Tj T* ET
+Q
+Q
+ 
+
+endstream
+endobj
+18 0 obj
+<<
+/Contents 19 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+19 0 obj
+<<
+/Length 4127
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 57.02362 774.7008 cm
+q
+0.235300 0.235300 0.235300 rg
+BT 1 0 0 1 0 3 Tm /F3 10 Tf 13 TL (Technical interview questions) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 756.5008 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.7 Tf 12.2 TL (1. How would you model monthly readings and corrections?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 738.3008 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.7 Tf 12.2 TL (2. Why should pending readings be excluded from official reports?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 720.1008 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.7 Tf 12.2 TL (3. How can an anomaly rule be designed without machine learning?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 701.9008 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.7 Tf 12.2 TL (4. How would you prevent duplicate CSV imports?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 683.7008 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.7 Tf 12.2 TL (5. What caveats should accompany an avoided-emissions estimate?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 664.7008 cm
+q
+0.235300 0.235300 0.235300 rg
+BT 1 0 0 1 0 3 Tm /F3 10 Tf 13 TL (Expected demonstration scenarios) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 646.5008 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.7 Tf 12.2 TL (1. Register a solar installation and submit readings.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 628.3008 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.7 Tf 12.2 TL (2. Import a CSV containing duplicates and invalid values.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 610.1008 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.7 Tf 12.2 TL (3. Coordinator rejects one reading and approves another.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 591.9008 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.7 Tf 12.2 TL (4. Show community dashboard recalculating from approved data only.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 573.7008 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.7 Tf 12.2 TL (5. Generate an emissions estimate with its factor and source displayed.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 548.7008 cm
+q
+0.133300 0.133300 0.133300 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (L. Project deliverables) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 530.5008 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.7 Tf 12.2 TL (\177 Backend source code with documented setup and configuration.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 512.3008 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.7 Tf 12.2 TL (\177 Frontend source code with documented setup and environment variables.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 494.1008 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.7 Tf 12.2 TL (\177 Database schema / initialization scripts and representative seed data.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 475.9008 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.7 Tf 12.2 TL (\177 ER diagram and logical system architecture diagram.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 457.7008 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.7 Tf 12.2 TL (\177 API documentation and a complete Postman collection, including error cases.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 439.5008 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.7 Tf 12.2 TL (\177 Test plan, test cases and execution evidence.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 421.3008 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.7 Tf 12.2 TL (\177 GitHub repository with meaningful commits and a clear README.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 403.1008 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.7 Tf 12.2 TL (\177 Screenshots of the main workflows and dashboards.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 384.9008 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.7 Tf 12.2 TL (\177 Deployment instructions and a working demonstration environment, if available.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 366.7008 cm
+q
+0.102000 0.102000 0.102000 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.7 Tf 12.2 TL (\177 Final demonstration and a concise SDG impact report with metric definitions and limitations.) Tj T* ET
+Q
+Q
+ 
+
+endstream
+endobj
+xref
+0 20
+0000000000 65535 f 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000141 00000 n 
+0000000190 00000 n 
+0000000389 00000 n 
+0000010997 00000 n 
+0000011070 00000 n 
+0000011177 00000 n 
+0000011289 00000 n 
+0000011408 00000 n 
+0000011486 00000 n 
+0000011592 00000 n 
+0000011793 00000 n 
+0000020328 00000 n 
+0000020529 00000 n 
+0000034483 00000 n 
+0000034684 00000 n 
+0000043940 00000 n 
+0000044141 00000 n 
+trailer
+<<
+/Size 20
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+48321
+%%EOF
