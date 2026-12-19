@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Link, Navigate, useNavigate, useSearchParams } from "react-router-dom";
 import {
   ArrowRight, BarChart3, Leaf, LockKeyhole, Mail, Moon, ShieldCheck, Sparkles,
-  Sun, UserRound, Users, Zap,
+  Sun, UserRound, Users,
 } from "lucide-react";
 import { errorMessage } from "../api/client";
 import { useAuth } from "../context/AuthContext";
@@ -71,19 +71,6 @@ export default function AuthPage({ register = false }) {
             <div><span><Sun size={17} /></span><strong>Production insights</strong><small>See your clean-energy contribution</small></div>
             <div><span><Users size={17} /></span><strong>Community connected</strong><small>Make local energy visible</small></div>
             <div><span><BarChart3 size={17} /></span><strong>Progress, made clear</strong><small>Follow activity and approvals</small></div>
-          </div>
-          <div className="visual-art" aria-hidden="true">
-            <div className="art-halo art-halo-one" />
-            <div className="art-halo art-halo-two" />
-            <div className="art-sun"><Sun size={24} /></div>
-            <div className="art-spark art-spark-one"><Zap size={15} /></div>
-            <div className="art-spark art-spark-two"><Leaf size={16} /></div>
-            <svg viewBox="0 0 460 180" role="presentation">
-              <path className="art-chart-fill" d="M0 145 C45 138 54 100 105 112 S174 89 214 98 S275 52 323 73 S390 31 460 14 V180 H0Z" />
-              <path className="art-chart-line" d="M0 145 C45 138 54 100 105 112 S174 89 214 98 S275 52 323 73 S390 31 460 14" />
-              <circle cx="323" cy="73" r="5" /><circle cx="460" cy="14" r="5" />
-            </svg>
-            <div className="art-caption"><span className="art-caption-icon"><Leaf size={15} /></span><span><strong>Energy that brings us together</strong><small>Designed for your local community</small></span></div>
           </div>
         </section>
 
