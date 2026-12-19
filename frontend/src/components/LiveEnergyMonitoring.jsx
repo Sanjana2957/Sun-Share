@@ -351,13 +351,13 @@ function LiveEnergyMonitoring({ user }) {
                 <div className="meter-chart-wrap">
                   <ResponsiveContainer width="100%" height="100%">
                     <AreaChart data={powerHistory}>
-                      <CartesianGrid stroke="#edf2ee" vertical={false} />
+                      <CartesianGrid stroke="var(--chart-grid)" vertical={false} />
                       <XAxis dataKey="recordedAt" tickFormatter={chartTime} minTickGap={24} />
                       <YAxis unit=" kW" width={58} />
                       <Tooltip labelFormatter={chartTime} formatter={(value) => [`${value} kW`, "Power"]} />
                       <Legend />
-                      <Area type="monotone" dataKey="solarPowerKw" name="Solar production" stroke="#27835c" fill="#dcefe3" />
-                      <Area type="monotone" dataKey="consumptionPowerKw" name="Consumption" stroke="#6198b7" fill="#e2eff5" />
+                      <Area type="monotone" dataKey="solarPowerKw" name="Solar production" stroke="var(--chart-production)" fill="var(--chart-production-fill)" />
+                      <Area type="monotone" dataKey="consumptionPowerKw" name="Consumption" stroke="var(--chart-consumption)" fill="var(--chart-consumption-fill)" />
                     </AreaChart>
                   </ResponsiveContainer>
                 </div>
@@ -369,13 +369,13 @@ function LiveEnergyMonitoring({ user }) {
                 <div className="meter-chart-wrap">
                   <ResponsiveContainer width="100%" height="100%">
                     <LineChart data={daily.snapshots}>
-                      <CartesianGrid stroke="#edf2ee" vertical={false} />
+                      <CartesianGrid stroke="var(--chart-grid)" vertical={false} />
                       <XAxis dataKey="recordedAt" tickFormatter={chartTime} minTickGap={24} />
                       <YAxis unit=" kWh" width={62} />
                       <Tooltip labelFormatter={chartTime} formatter={(value) => [`${value} kWh`]} />
                       <Legend />
-                      <Line type="monotone" dataKey="generatedTodayKwh" name="Generated" stroke="#27835c" dot={false} />
-                      <Line type="monotone" dataKey="consumedTodayKwh" name="Consumed" stroke="#6198b7" dot={false} />
+                      <Line type="monotone" dataKey="generatedTodayKwh" name="Generated" stroke="var(--chart-production)" dot={false} />
+                      <Line type="monotone" dataKey="consumedTodayKwh" name="Consumed" stroke="var(--chart-consumption)" dot={false} />
                     </LineChart>
                   </ResponsiveContainer>
                 </div>
@@ -389,13 +389,13 @@ function LiveEnergyMonitoring({ user }) {
                 <div className="meter-chart-wrap">
                   <ResponsiveContainer width="100%" height="100%">
                     <BarChart data={dailyHistory}>
-                      <CartesianGrid stroke="#edf2ee" vertical={false} />
+                      <CartesianGrid stroke="var(--chart-grid)" vertical={false} />
                       <XAxis dataKey="date" minTickGap={16} />
                       <YAxis unit=" kWh" width={62} />
                       <Tooltip formatter={(value) => [`${value} kWh`]} />
                       <Legend />
-                      <Bar dataKey="generated" name="Generated" fill="#27835c" radius={[4, 4, 0, 0]} />
-                      <Bar dataKey="consumed" name="Consumed" fill="#79a9c2" radius={[4, 4, 0, 0]} />
+                      <Bar dataKey="generated" name="Generated" fill="var(--chart-production)" radius={[4, 4, 0, 0]} />
+                      <Bar dataKey="consumed" name="Consumed" fill="var(--chart-consumption)" radius={[4, 4, 0, 0]} />
                     </BarChart>
                   </ResponsiveContainer>
                 </div>
@@ -486,13 +486,13 @@ function CoordinatorMonitoring({ summary, error, loading }) {
                 <div className="meter-chart-wrap">
                   <ResponsiveContainer width="100%" height="100%">
                     <BarChart data={installationChart}>
-                      <CartesianGrid stroke="#edf2ee" vertical={false} />
+                      <CartesianGrid stroke="var(--chart-grid)" vertical={false} />
                       <XAxis dataKey="name" minTickGap={16} />
                       <YAxis unit=" kW" width={58} />
                       <Tooltip formatter={(value) => [`${value} kW`]} />
                       <Legend />
-                      <Bar dataKey="production" name="Solar production" fill="#27835c" radius={[4, 4, 0, 0]} />
-                      <Bar dataKey="consumption" name="Consumption" fill="#79a9c2" radius={[4, 4, 0, 0]} />
+                      <Bar dataKey="production" name="Solar production" fill="var(--chart-production)" radius={[4, 4, 0, 0]} />
+                      <Bar dataKey="consumption" name="Consumption" fill="var(--chart-consumption)" radius={[4, 4, 0, 0]} />
                     </BarChart>
                   </ResponsiveContainer>
                 </div>
@@ -503,13 +503,13 @@ function CoordinatorMonitoring({ summary, error, loading }) {
                 <div className="meter-chart-wrap">
                   <ResponsiveContainer width="100%" height="100%">
                     <LineChart data={dailyHistory}>
-                      <CartesianGrid stroke="#edf2ee" vertical={false} />
+                      <CartesianGrid stroke="var(--chart-grid)" vertical={false} />
                       <XAxis dataKey="date" minTickGap={16} />
                       <YAxis unit=" kWh" width={62} />
                       <Tooltip formatter={(value) => [`${value} kWh`]} />
                       <Legend />
-                      <Line type="monotone" dataKey="generatedKwh" name="Generated" stroke="#27835c" dot={false} />
-                      <Line type="monotone" dataKey="consumedKwh" name="Consumed" stroke="#6198b7" dot={false} />
+                      <Line type="monotone" dataKey="generatedKwh" name="Generated" stroke="var(--chart-production)" dot={false} />
+                      <Line type="monotone" dataKey="consumedKwh" name="Consumed" stroke="var(--chart-consumption)" dot={false} />
                     </LineChart>
                   </ResponsiveContainer>
                 </div>

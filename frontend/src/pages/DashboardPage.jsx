@@ -2,7 +2,7 @@ import { useCallback, useEffect, useState } from "react";
 import {
   Activity, AlertTriangle, ArrowUpRight, BarChart3, Bell, Check, ChevronDown,
   ChevronLeft, ChevronRight, CircleHelp, ClipboardCheck, CloudSun, Home, Leaf, LogOut, Menu,
-  MessageSquareText, Pencil, Plus, Search, Settings2, ShieldCheck, Sun,
+  MessageSquareText, Moon, Pencil, Plus, Search, Settings2, ShieldCheck, Sun,
   Save, Trash2, Users, X, Zap,
 } from "lucide-react";
 import {
@@ -11,6 +11,7 @@ import {
 } from "recharts";
 import { api, errorMessage } from "../api/client";
 import { useAuth } from "../context/AuthContext";
+import { useTheme } from "../context/ThemeContext";
 import LiveEnergyMonitoring from "../components/LiveEnergyMonitoring";
 
 const EMPTY = {
@@ -150,6 +151,7 @@ function StatusBadge({ status }) {
 
 export default function DashboardPage() {
   const { user, logout, updateProfile } = useAuth();
+  const { theme, toggleTheme } = useTheme();
   const [section, setSection] = useState("Overview");
   const [data, setData] = useState(EMPTY);
   const [loading, setLoading] = useState(true);
@@ -258,7 +260,10 @@ export default function DashboardPage() {
   const pageProps = { data, user, selectedInstallation, setSelectedInstallation, runAction, refresh, setNotice };
 
   return (
-    <div className={`app-shell${sidebarCollapsed ? " sidebar-collapsed" : ""}${sidebarOpen ? " sidebar-open" : ""}`}>
+    <div
+      className={`app-shell${sidebarCollapsed ? " sidebar-collapsed" : ""}${sidebarOpen ? " sidebar-open" : ""}`}
+      data-role={user.role.toLowerCase()}
+    >
       <aside className="sidebar">
         <div className="sidebar-brand">
           <div className="sidebar-brand-lockup">
@@ -273,13 +278,14 @@ export default function DashboardPage() {
             {sidebarCollapsed ? <ChevronRight size={16} /> : <ChevronLeft size={16} />}
           </button>
         </div>
-        <div className="workspace-label">WORKSPACE</div>
+        <div className="workspace-label">YOUR ENERGY WORKSPACE</div>
         <div className="role-pill"><span />{roleTitles[user.role] || user.role}</div>
         <nav className="side-nav" aria-label="Main navigation">
           {(menus[user.role] || menus.MEMBER).map(([label, Icon]) => (
             <button
               key={label}
               title={label}
+              aria-current={section === label ? "page" : undefined}
               className={`nav-item ${section === label ? "active" : ""}`}
               onClick={() => { setSection(label); setSidebarOpen(false); }}
             >
@@ -289,7 +295,7 @@ export default function DashboardPage() {
           ))}
         </nav>
         <div className="sidebar-bottom">
-          <div className="sidebar-help"><span className="help-mark"><Leaf size={16} /></span><strong>Powered by community</strong><small>Every shared unit adds up.</small></div>
+          <div className="sidebar-help"><span className="help-mark"><Leaf size={16} /></span><strong>Energy, shared</strong><small>Every local contribution adds up.</small></div>
           <div className="user-profile">
             <div className="avatar">{(user.name || "S").slice(0, 1).toUpperCase()}</div>
             <div className="user-copy" title={user.email}><strong>{user.name}</strong><small>Account ID: {user.id}</small></div>
@@ -311,6 +317,15 @@ export default function DashboardPage() {
             <span>SunShare</span><ChevronRight size={14} /><strong>{section}</strong>
           </div>
           <div className="topbar-actions">
+            <button
+              className="icon-button theme-toggle"
+              aria-label={theme === "dark" ? "Switch to light theme" : "Switch to dark theme"}
+              aria-pressed={theme === "dark"}
+              title={theme === "dark" ? "Switch to light theme" : "Switch to dark theme"}
+              onClick={toggleTheme}
+            >
+              {theme === "dark" ? <Sun size={18} /> : <Moon size={18} />}
+            </button>
             <button className="icon-button" aria-label="Refresh data" onClick={() => refresh(true)} title="Refresh"><Settings2 size={18} /></button>
             <span className="topbar-date">{new Date().toLocaleDateString(undefined, { weekday: "short", month: "short", day: "numeric" })}</span>
             <div className="avatar avatar-small">{(user.name || "S").slice(0, 1).toUpperCase()}</div>
@@ -589,7 +604,7 @@ function OverviewSection({ data, errors, user, selectedInstallation, setSelected
   return (
     <>
       <SectionTitle
-        className="overview-hero"
+        className={`overview-hero overview-hero-${user.role.toLowerCase()}`}
         eyebrow={new Date().toLocaleDateString(undefined, { weekday: "long", month: "long", day: "numeric" }).toUpperCase()}
         title={`Good energy, ${user.name.split(" ")[0]}.`}
         description={user.role === "PROSUMER"
@@ -663,16 +678,16 @@ function OverviewSection({ data, errors, user, selectedInstallation, setSelected
               <ResponsiveContainer width="100%" height={280}>
                 <AreaChart data={history} margin={{ top: 8, right: 8, left: -18, bottom: 0 }}>
                   <defs>
-                    <linearGradient id="generatedFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stopColor="#2e9b71" stopOpacity={0.17} /><stop offset="100%" stopColor="#2e9b71" stopOpacity={0} /></linearGradient>
-                    <linearGradient id="consumedFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stopColor="#6b9fc2" stopOpacity={0.14} /><stop offset="100%" stopColor="#6b9fc2" stopOpacity={0} /></linearGradient>
+                    <linearGradient id="generatedFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stopColor="var(--chart-production)" stopOpacity={0.17} /><stop offset="100%" stopColor="var(--chart-production)" stopOpacity={0} /></linearGradient>
+                    <linearGradient id="consumedFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stopColor="var(--chart-consumption)" stopOpacity={0.14} /><stop offset="100%" stopColor="var(--chart-consumption)" stopOpacity={0} /></linearGradient>
                   </defs>
-                  <CartesianGrid stroke="#edf2ef" vertical={false} />
-                  <XAxis dataKey="date" tickLine={false} axisLine={false} tick={{ fill: "#82918a", fontSize: 11 }} />
-                  <YAxis tickLine={false} axisLine={false} tick={{ fill: "#82918a", fontSize: 11 }} />
+                  <CartesianGrid stroke="var(--chart-grid)" vertical={false} />
+                  <XAxis dataKey="date" tickLine={false} axisLine={false} tick={{ fill: "var(--chart-axis)", fontSize: 11 }} />
+                  <YAxis tickLine={false} axisLine={false} tick={{ fill: "var(--chart-axis)", fontSize: 11 }} />
                   <Tooltip content={<ChartTooltip />} />
-                  <Legend iconType="circle" wrapperStyle={{ fontSize: 12, color: "#62726a" }} />
-                  <Area type="monotone" dataKey="generated" name="Produced" stroke="#26865f" strokeWidth={2.5} fill="url(#generatedFill)" connectNulls />
-                  <Area type="monotone" dataKey="consumed" name="Consumed" stroke="#719dbb" strokeWidth={2.5} fill="url(#consumedFill)" connectNulls />
+                  <Legend iconType="circle" wrapperStyle={{ fontSize: 12, color: "var(--text-soft)" }} />
+                  <Area type="monotone" dataKey="generated" name="Produced" stroke="var(--chart-production)" strokeWidth={2.5} fill="url(#generatedFill)" connectNulls />
+                  <Area type="monotone" dataKey="consumed" name="Consumed" stroke="var(--chart-consumption)" strokeWidth={2.5} fill="url(#consumedFill)" connectNulls />
                 </AreaChart>
               </ResponsiveContainer>
             </div>
@@ -719,14 +734,14 @@ function OverviewSection({ data, errors, user, selectedInstallation, setSelected
                 <div className="chart-wrap solar-demo-chart">
                   <ResponsiveContainer width="100%" height={280}>
                     <ComposedChart data={solarDemoRows} margin={{ top: 8, right: 6, left: -18, bottom: 0 }}>
-                      <CartesianGrid stroke="#edf2ef" vertical={false} />
-                      <XAxis dataKey="label" tickLine={false} axisLine={false} tick={{ fill: "#82918a", fontSize: 10 }} />
-                      <YAxis yAxisId="energy" tickLine={false} axisLine={false} tick={{ fill: "#82918a", fontSize: 10 }} />
-                      <YAxis yAxisId="weather" orientation="right" tickLine={false} axisLine={false} tick={{ fill: "#82918a", fontSize: 10 }} />
+                      <CartesianGrid stroke="var(--chart-grid)" vertical={false} />
+                      <XAxis dataKey="label" tickLine={false} axisLine={false} tick={{ fill: "var(--chart-axis)", fontSize: 11 }} />
+                      <YAxis yAxisId="energy" tickLine={false} axisLine={false} tick={{ fill: "var(--chart-axis)", fontSize: 11 }} />
+                      <YAxis yAxisId="weather" orientation="right" tickLine={false} axisLine={false} tick={{ fill: "var(--chart-axis)", fontSize: 11 }} />
                       <Tooltip />
-                      <Legend wrapperStyle={{ fontSize: 10 }} />
-                      <Bar yAxisId="energy" dataKey="approvedEnergyGeneratedKwh" name="Approved generation (kWh)" fill="#2c9065" radius={[3, 3, 0, 0]} />
-                      <Line yAxisId="weather" type="monotone" dataKey="averageSolarRadiationKwhM2" name="Solar radiation (kWh/m²)" stroke="#d6a64f" strokeWidth={2} dot={false} />
+                      <Legend wrapperStyle={{ fontSize: 12 }} />
+                      <Bar yAxisId="energy" dataKey="approvedEnergyGeneratedKwh" name="Approved generation (kWh)" fill="var(--chart-production)" radius={[3, 3, 0, 0]} />
+                      <Line yAxisId="weather" type="monotone" dataKey="averageSolarRadiationKwhM2" name="Solar radiation (kWh/m²)" stroke="var(--chart-warning)" strokeWidth={2} dot={false} />
                     </ComposedChart>
                   </ResponsiveContainer>
                 </div>
@@ -1288,13 +1303,13 @@ function DemoAnalyticsSection() {
                 <div className="chart-wrap">
                   <ResponsiveContainer width="100%" height={280}>
                     <BarChart data={analytics.trends} margin={{ top: 8, right: 8, left: -18, bottom: 0 }}>
-                      <CartesianGrid stroke="#edf2ef" vertical={false} />
-                      <XAxis dataKey="label" tickLine={false} axisLine={false} tick={{ fill: "#82918a", fontSize: 10 }} />
-                      <YAxis tickLine={false} axisLine={false} tick={{ fill: "#82918a", fontSize: 10 }} />
+                      <CartesianGrid stroke="var(--chart-grid)" vertical={false} />
+                      <XAxis dataKey="label" tickLine={false} axisLine={false} tick={{ fill: "var(--chart-axis)", fontSize: 11 }} />
+                      <YAxis tickLine={false} axisLine={false} tick={{ fill: "var(--chart-axis)", fontSize: 11 }} />
                       <Tooltip />
-                      <Legend wrapperStyle={{ fontSize: 10 }} />
-                      <Bar dataKey="approvedEnergyGeneratedKwh" name="Approved production" fill="#2c9065" radius={[3, 3, 0, 0]} />
-                      <Bar dataKey="approvedEnergyConsumedKwh" name="Approved consumption" fill="#76a6c1" radius={[3, 3, 0, 0]} />
+                      <Legend wrapperStyle={{ fontSize: 12 }} />
+                      <Bar dataKey="approvedEnergyGeneratedKwh" name="Approved production" fill="var(--chart-production)" radius={[3, 3, 0, 0]} />
+                      <Bar dataKey="approvedEnergyConsumedKwh" name="Approved consumption" fill="var(--chart-consumption)" radius={[3, 3, 0, 0]} />
                     </BarChart>
                   </ResponsiveContainer>
                 </div>
@@ -1306,14 +1321,14 @@ function DemoAnalyticsSection() {
                 <div className="chart-wrap">
                   <ResponsiveContainer width="100%" height={280}>
                     <ComposedChart data={analytics.trends} margin={{ top: 8, right: 6, left: -18, bottom: 0 }}>
-                      <CartesianGrid stroke="#edf2ef" vertical={false} />
-                      <XAxis dataKey="label" tickLine={false} axisLine={false} tick={{ fill: "#82918a", fontSize: 10 }} />
-                      <YAxis yAxisId="energy" tickLine={false} axisLine={false} tick={{ fill: "#82918a", fontSize: 10 }} />
-                      <YAxis yAxisId="weather" orientation="right" tickLine={false} axisLine={false} tick={{ fill: "#82918a", fontSize: 10 }} />
+                      <CartesianGrid stroke="var(--chart-grid)" vertical={false} />
+                      <XAxis dataKey="label" tickLine={false} axisLine={false} tick={{ fill: "var(--chart-axis)", fontSize: 11 }} />
+                      <YAxis yAxisId="energy" tickLine={false} axisLine={false} tick={{ fill: "var(--chart-axis)", fontSize: 11 }} />
+                      <YAxis yAxisId="weather" orientation="right" tickLine={false} axisLine={false} tick={{ fill: "var(--chart-axis)", fontSize: 11 }} />
                       <Tooltip />
-                      <Legend wrapperStyle={{ fontSize: 10 }} />
-                      <Bar yAxisId="energy" dataKey="approvedEnergyGeneratedKwh" name="Approved generation (kWh)" fill="#2c9065" radius={[3, 3, 0, 0]} />
-                      <Line yAxisId="weather" type="monotone" dataKey="averageSolarRadiationKwhM2" name="Solar radiation (kWh/m²)" stroke="#d6a64f" strokeWidth={2} dot={false} />
+                      <Legend wrapperStyle={{ fontSize: 12 }} />
+                      <Bar yAxisId="energy" dataKey="approvedEnergyGeneratedKwh" name="Approved generation (kWh)" fill="var(--chart-production)" radius={[3, 3, 0, 0]} />
+                      <Line yAxisId="weather" type="monotone" dataKey="averageSolarRadiationKwhM2" name="Solar radiation (kWh/m²)" stroke="var(--chart-warning)" strokeWidth={2} dot={false} />
                     </ComposedChart>
                   </ResponsiveContainer>
                 </div>
